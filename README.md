@@ -23,7 +23,7 @@
 | --- | --- | --- |
 | **[note Booster](https://note-booster.app)** | noteのビュー・スキ・フォロワー推移を、Chrome拡張とWebダッシュボードで可視化 | `Live` |
 | **[SheetPress](https://sheetpress.app)** | GoogleスプレッドシートをCMSとして、Webサイトを作成・更新できるサービス | `Released` |
-| **[日本語検索フィルター](https://github.com/nihei1206/chrome-ext-1click-ja)** | Google検索の結果を、日本語のページだけにワンクリックで絞り込むChrome拡張 | `Released` |
+| **[日本語検索フィルター](https://github.com/moio-studio/chrome-ext-1click-ja)** | Google検索の結果を、日本語のページだけにワンクリックで絞り込むChrome拡張 | `Released` |
 | **[NichiViet](https://nichiviet.com)** | 日本とベトナムの暮らし・手続き・クリエイター情報をつなぐ生活情報プロダクト | `Public` `Building` |
 | **[Saigon AI Development Meetup](https://saigon-ai.dev)** | ホーチミン市で、AIを実際に作りながら学ぶ開発コミュニティ | `Organizing` |
 | **[tnihei.com](https://tnihei.com)** | AIプロダクト、個人開発、海外で働くこと、ベトナムでの暮らしを書く個人ブログ | `Writing` |
@@ -50,8 +50,8 @@
 
 | Repository | About |
 | --- | --- |
-| **[oitama_trans](https://github.com/nihei1206/oitama_trans)** | 卒業研究「置賜方言における共通語への機械翻訳と性能評価」（優秀発表賞） |
-| **[OitamaDict](https://github.com/nihei1206/OitamaDict)** | 卒業研究で作成した、Sudachiで利用できる山形県置賜地方の方言コーパス |
+| **[oitama_trans](https://github.com/moio-studio/oitama_trans)** | 卒業研究「置賜方言における共通語への機械翻訳と性能評価」（優秀発表賞） |
+| **[OitamaDict](https://github.com/moio-studio/OitamaDict)** | 卒業研究で作成した、Sudachiで利用できる山形県置賜地方の方言コーパス |
 
 ## Current toolbox
 

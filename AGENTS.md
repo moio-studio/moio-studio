@@ -1,6 +1,6 @@
 # AGENTS.md
 
-このリポジトリは `nihei1206` の GitHub プロフィール用リポジトリ（`README.md` と `assets/profile-header.svg`）です。
+このリポジトリは `moio-studio`（旧 `nihei1206`）の GitHub プロフィール用リポジトリ（リポジトリ名自体は `nihei1206` のまま）（`README.md` と `assets/profile-header.svg`）です。
 
 ## 編集方針
 
