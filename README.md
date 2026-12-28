@@ -4,7 +4,7 @@
 
 <p align="center">
   <a href="https://tnihei.com/moio-studio/"><img src="https://img.shields.io/badge/Website-tnihei.com%2Fmoio--studio-111827?style=flat-square&logo=safari&logoColor=white" alt="Website"></a>
-  <a href="https://x.com/2timesbottle"><img src="https://img.shields.io/badge/X-Founder%20%402timesbottle-111827?style=flat-square&logo=x&logoColor=white" alt="X (Founder &amp; Notes)"></a>
+  <a href="https://x.com/moio_studio"><img src="https://img.shields.io/badge/X-%40moio__studio-111827?style=flat-square&logo=x&logoColor=white" alt="X (@moio_studio)"></a>
   <a href="mailto:support@tnihei.com"><img src="https://img.shields.io/badge/Support-support%40tnihei.com-29D3C2?style=flat-square&logo=maildotru&logoColor=07111F" alt="Support"></a>
 </p>
 
@@ -40,6 +40,6 @@ Operating between Tokyo and Ho Chi Minh City.
 
 - **Studio Hub & Legal**: [tnihei.com/moio-studio](https://tnihei.com/moio-studio/)
 - **Articles (Zenn)**: [zenn.dev/2timesbottle](https://zenn.dev/2timesbottle)
-- **Founder Notes (X)**: [@2timesbottle](https://x.com/2timesbottle)
+- **X**: [@moio_studio](https://x.com/moio_studio)
 - **General Inquiries**: [contact@tnihei.com](mailto:contact@tnihei.com)
 - **Support & Legal**: [support@tnihei.com](mailto:support@tnihei.com)
