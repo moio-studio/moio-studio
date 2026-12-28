@@ -1,64 +1,45 @@
 <p align="center">
-  <img src="./assets/profile-header.svg" alt="Mota Nihei — Gen AI PM and solo maker in Ho Chi Minh City" width="100%">
+  <img src="./assets/profile-header.svg" alt="MOIO Studio — Open-source tools, browser extensions, and AI-powered products" width="100%">
 </p>
 
 <p align="center">
-  <a href="https://tnihei.com"><img src="https://img.shields.io/badge/Website-tnihei.com-111827?style=flat-square&logo=safari&logoColor=white" alt="Website"></a>
-  <a href="https://twitter.com/2timesbottle"><img src="https://img.shields.io/badge/X-@2timesbottle-111827?style=flat-square&logo=x&logoColor=white" alt="X"></a>
-  <a href="https://zenn.dev/2timesbottle"><img src="https://img.shields.io/badge/Zenn-2timesbottle-3EA8FF?style=flat-square&logo=zenn&logoColor=white" alt="Zenn"></a>
-  <a href="https://saigon-ai.dev"><img src="https://img.shields.io/badge/Community-Saigon_AI_Dev-FF6B35?style=flat-square" alt="Saigon AI Development Meetup"></a>
+  <a href="https://tnihei.com/moio-studio/"><img src="https://img.shields.io/badge/Website-tnihei.com%2Fmoio--studio-111827?style=flat-square&logo=safari&logoColor=white" alt="Website"></a>
+  <a href="https://x.com/2timesbottle"><img src="https://img.shields.io/badge/X-Founder%20%402timesbottle-111827?style=flat-square&logo=x&logoColor=white" alt="X (Founder &amp; Notes)"></a>
+  <a href="mailto:support@tnihei.com"><img src="https://img.shields.io/badge/Support-support%40tnihei.com-29D3C2?style=flat-square&logo=maildotru&logoColor=07111F" alt="Support"></a>
 </p>
 
-## こんにちは、motaです
+**MOIO Studio** builds small, practical software — web apps, Chrome extensions, and AI-powered tools — runs them in production, and publishes reusable pieces as open source.
 
-ホーチミン市を拠点に、生成AI領域のプロダクトマネジメントと個人開発をしています。
-仕事や暮らしのなかで見つけた課題を、小さく作り、公開し、実際に運用しながら育てるのが好きです。
+Operating between Tokyo and Ho Chi Minh City.
 
-いまの主なテーマは **AI × Product / Japan × Vietnam / Writing & Community**。
-企画だけで終わらせず、実装・公開・運用までつなげることを大切にしています。
+## Products & Web Apps
 
-## Shipping
-
-| Product | What it does | Status |
+| Product | Description | Status |
 | --- | --- | --- |
-| **[note Booster](https://note-booster.app)** | noteのビュー・スキ・フォロワー推移を、Chrome拡張とWebダッシュボードで可視化 | `Live` |
-| **[SheetPress](https://sheetpress.app)** | GoogleスプレッドシートをCMSとして、Webサイトを作成・更新できるサービス | `Released` |
-| **[日本語検索フィルター](https://github.com/moio-studio/chrome-ext-1click-ja)** | Google検索の結果を、日本語のページだけにワンクリックで絞り込むChrome拡張 | `Released` |
-| **[NichiViet](https://nichiviet.com)** | 日本とベトナムの暮らし・手続き・クリエイター情報をつなぐ生活情報プロダクト | `Public` `Building` |
-| **[Saigon AI Development Meetup](https://saigon-ai.dev)** | ホーチミン市で、AIを実際に作りながら学ぶ開発コミュニティ | `Organizing` |
-| **[tnihei.com](https://tnihei.com)** | AIプロダクト、個人開発、海外で働くこと、ベトナムでの暮らしを書く個人ブログ | `Writing` |
+| **[SheetPress](https://sheetpress.app)** | Turn Google Sheets into published websites and headless APIs | `Live` |
+| **[Auto Meeting Opener](https://amo.tnihei.com/)** | Chrome MV3 extension that opens upcoming Google Calendar video meetings with local-only processing | `In Development` |
+| **[NichiViet](https://nichiviet.com)** | Portal for living guides, procedures, and creator info between Japan and Vietnam | `Live` |
+| **[note Booster](https://note-booster.app)** | Analytics dashboard and Chrome extension for tracking note creator growth | `Live` |
 
-## Building now
+## Open Source
 
-- **note Booster** — サービス提供中
-- **NichiViet** — 日越生活の手続き情報、体験記事、クリエイター情報をひとつの場所へ集約中
-- **Yatai** — 日本・東南アジア間の小規模ECに向けた在庫管理プロダクトを検証中
+| Repository | Stack | Description |
+| --- | --- | --- |
+| **[tv-proximity](https://github.com/moio-studio/tv-proximity)** | `Kotlin` · `MIT` | On-device AI proximity blackout app for Android TV using a USB webcam (Camera2 + ML Kit) |
+| **[chrome-ext-1click-ja](https://github.com/moio-studio/chrome-ext-1click-ja)** | `JavaScript` | One-click Chrome extension that filters Google Search results to Japanese pages |
+| **[oitama_trans](https://github.com/moio-studio/oitama_trans)** | `Python` | Yamagata Oitama dialect-to-Standard Japanese machine translation research |
+| **[OitamaDict](https://github.com/moio-studio/OitamaDict)** | `Corpus` | Sudachi-compatible dialect dictionary corpus for Yamagata Oitama dialect |
 
-## Writing
+<sub>Also public: [1click-japanese](https://github.com/moio-studio/1click-japanese) (Manifest V3) · [sheet-cell-editor](https://github.com/moio-studio/sheet-cell-editor)</sub>
 
-個人ブログ **[tnihei.com](https://tnihei.com)** に、作ったものと考えたことをまとめています。
+## Tech Stack
 
-- [静的ブログのサイト内検索を、日本語の表記ゆれに強くした](https://tnihei.com/posts/static-blog-japanese-search/)
-- [仕事用と個人用のGitHub、Cloudflareを、ディレクトリだけで切り替える](https://tnihei.com/posts/multi-account-ssh-direnv/)
-- [ベトナムに残りたい。でも、「日本人だから」の仕事はいつまであるんだろう](https://tnihei.com/posts/staying-in-vietnam-beyond-being-japanese/)
+`TypeScript` · `React` · `Cloudflare Workers` · `Hono` · `Chrome Extensions (MV3)` · `Edge AI` · `Hugo`
 
-技術だけでなく、海外就職、プロダクトづくり、コミュニティ、家族とのベトナム生活についても書いています。
+## Notes & Contact
 
-## Academic roots
-
-学生時代の卒業研究と、そこで作成した成果物です。
-
-| Repository | About |
-| --- | --- |
-| **[oitama_trans](https://github.com/moio-studio/oitama_trans)** | 卒業研究「置賜方言における共通語への機械翻訳と性能評価」（優秀発表賞） |
-| **[OitamaDict](https://github.com/moio-studio/OitamaDict)** | 卒業研究で作成した、Sudachiで利用できる山形県置賜地方の方言コーパス |
-
-## Current toolbox
-
-`TypeScript` · `React` · `Cloudflare Workers` · `Hono` · `Hugo` · `AI agents` · `Product management`
-
-<p align="center">
-  <strong>Build small. Ship for real. Learn in public.</strong><br>
-  <sub>Ho Chi Minh City, Vietnam</sub>
-</p>
-
+- **Studio Hub & Legal**: [tnihei.com/moio-studio](https://tnihei.com/moio-studio/)
+- **Articles (Zenn)**: [zenn.dev/2timesbottle](https://zenn.dev/2timesbottle)
+- **Founder Notes (X)**: [@2timesbottle](https://x.com/2timesbottle)
+- **General Inquiries**: [contact@tnihei.com](mailto:contact@tnihei.com)
+- **Support & Legal**: [support@tnihei.com](mailto:support@tnihei.com)
