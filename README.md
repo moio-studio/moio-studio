@@ -3,9 +3,9 @@
 </p>
 
 <p align="center">
-  <a href="https://tnihei.com/moio-studio/"><img src="https://img.shields.io/badge/Website-tnihei.com%2Fmoio--studio-111827?style=flat-square&logo=safari&logoColor=white" alt="Website"></a>
+  <a href="https://moio-studio.com/"><img src="https://img.shields.io/badge/Website-moio--studio.com-111827?style=flat-square&logo=safari&logoColor=white" alt="Website"></a>
   <a href="https://x.com/moio_studio"><img src="https://img.shields.io/badge/X-%40moio__studio-111827?style=flat-square&logo=x&logoColor=white" alt="X (@moio_studio)"></a>
-  <a href="mailto:support@tnihei.com"><img src="https://img.shields.io/badge/Support-support%40tnihei.com-29D3C2?style=flat-square&logo=maildotru&logoColor=07111F" alt="Support"></a>
+  <a href="mailto:support@moio-studio.com"><img src="https://img.shields.io/badge/Support-support%40moio--studio.com-29D3C2?style=flat-square&logo=maildotru&logoColor=07111F" alt="Support"></a>
 </p>
 
 **MOIO Studio** builds small, practical software — web apps, Chrome extensions, and AI-powered tools — runs them in production, and publishes reusable pieces as open source.
@@ -17,7 +17,7 @@ Operating between Tokyo and Ho Chi Minh City.
 | Product | Description | Status |
 | --- | --- | --- |
 | **[SheetPress](https://sheetpress.app)** | Turn Google Sheets into published websites and headless APIs | `Live` |
-| **[Auto Meeting Opener](https://amo.tnihei.com/)** | Chrome MV3 extension that opens upcoming Google Calendar video meetings with local-only processing | `In Development` |
+| **[Auto Meeting Opener](https://amo.moio-studio.com/)** | Chrome MV3 extension that opens upcoming Google Calendar video meetings with local-only processing | `In Development` |
 | **[NichiViet](https://nichiviet.com)** | Portal for living guides, procedures, and creator info between Japan and Vietnam | `Live` |
 | **[note Booster](https://note-booster.app)** | Analytics dashboard and Chrome extension for tracking note creator growth | `Live` |
 
@@ -34,12 +34,13 @@ Operating between Tokyo and Ho Chi Minh City.
 
 ## Tech Stack
 
-`TypeScript` · `React` · `Cloudflare Workers` · `Hono` · `Chrome Extensions (MV3)` · `Edge AI` · `Hugo`
+`TypeScript` · `React` · `Astro` · `Cloudflare Workers` · `Hono` · `Chrome Extensions (MV3)` · `Edge AI` · `Hugo`
 
 ## Notes & Contact
 
-- **Studio Hub & Legal**: [tnihei.com/moio-studio](https://tnihei.com/moio-studio/)
+- **Studio Hub & Legal**: [moio-studio.com](https://moio-studio.com/)
+- **Personal Blog**: [tnihei.com](https://tnihei.com/)
 - **Articles (Zenn)**: [zenn.dev/2timesbottle](https://zenn.dev/2timesbottle)
 - **X**: [@moio_studio](https://x.com/moio_studio)
-- **General Inquiries**: [contact@tnihei.com](mailto:contact@tnihei.com)
-- **Support & Legal**: [support@tnihei.com](mailto:support@tnihei.com)
+- **General Inquiries**: [contact@moio-studio.com](mailto:contact@moio-studio.com)
+- **Support & Legal**: [support@moio-studio.com](mailto:support@moio-studio.com)
