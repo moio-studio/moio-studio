@@ -8,39 +8,35 @@
   <a href="mailto:support@moio-studio.com"><img src="https://img.shields.io/badge/Support-support%40moio--studio.com-29D3C2?style=flat-square&logo=maildotru&logoColor=07111F" alt="Support"></a>
 </p>
 
-**MOIO Studio** builds small, practical software — web apps, Chrome extensions, and AI-powered tools — runs them in production, and publishes reusable pieces as open source.
-
-Operating between Tokyo and Ho Chi Minh City.
-
-## Products & Web Apps
-
-| Product | Description | Status |
-| --- | --- | --- |
-| **[SheetPress](https://sheetpress.app)** | Turn Google Sheets into published websites and headless APIs | `Live` |
-| **[Auto Meeting Opener](https://amo.moio-studio.com/)** | Chrome MV3 extension that opens upcoming Google Calendar video meetings with local-only processing | `In Development` |
-| **[NichiViet](https://nichiviet.com)** | Portal for living guides, procedures, and creator info between Japan and Vietnam | `Live` |
-| **[note Booster](https://note-booster.app)** | Analytics dashboard and Chrome extension for tracking note creator growth | `Live` |
+**MOIO Studio** builds practical software and hardware-connected tools — web apps, Chrome extensions, and open-source utilities pursuing new I/O (*mới* + *io*).
 
 ## Open Source
 
 | Repository | Stack | Description |
 | --- | --- | --- |
+| **[Vibe Watch](https://github.com/moio-studio/vibe-watch)** | `ESP32-C6` · `BLE` · `SwiftUI` | Turns an ESP32-C6 AMOLED watch into a wireless 2-button BLE shortcut remote with live screen feedback for macOS |
+| **[Vibe Mic 2S](https://github.com/moio-studio/dji-vibe-mic-2s)** | `Swift` · `macOS` · `USB HID` | Maps DJI Mic Mini 2S transmitter buttons to macOS dictation, undo, and send shortcuts over USB ([v1.0.0](https://github.com/moio-studio/dji-vibe-mic-2s/releases/tag/v1.0.0)) |
+| **[1Click Japanese Search](https://github.com/moio-studio/1click-japanese)** | `Chrome MV3` | Lightweight Chrome extension that filters Google Search results to Japanese pages in one click ([Web Store](https://chromewebstore.google.com/detail/cnbmoidocnhdkkhmieejcpbkmhafdfng?hl=ja)) |
 | **[tv-proximity](https://github.com/moio-studio/tv-proximity)** | `Kotlin` · `MIT` | On-device AI proximity blackout app for Android TV using a USB webcam (Camera2 + ML Kit) |
-| **[chrome-ext-1click-ja](https://github.com/moio-studio/chrome-ext-1click-ja)** | `JavaScript` | One-click Chrome extension that filters Google Search results to Japanese pages |
-| **[oitama_trans](https://github.com/moio-studio/oitama_trans)** | `Python` | Yamagata Oitama dialect-to-Standard Japanese machine translation research |
-| **[OitamaDict](https://github.com/moio-studio/OitamaDict)** | `Corpus` | Sudachi-compatible dialect dictionary corpus for Yamagata Oitama dialect |
 
-<sub>Also public: [1click-japanese](https://github.com/moio-studio/1click-japanese) (Manifest V3) · [sheet-cell-editor](https://github.com/moio-studio/sheet-cell-editor)</sub>
+<sub>Also public: [oitama_trans](https://github.com/moio-studio/oitama_trans) · [OitamaDict](https://github.com/moio-studio/OitamaDict) · [sheet-cell-editor](https://github.com/moio-studio/sheet-cell-editor)</sub>
+
+## Products & Web Apps
+
+| Product | Description | Status |
+| --- | --- | --- |
+| **[SheetPress](https://sheetpress.app/)** | Turn Google Sheets into fast published websites and headless content APIs | `Live` |
+| **[NichiViet](https://nichiviet.com/)** | Practical living guides and administrative procedures between Japan and Vietnam | `Live` |
+| **[Auto Meeting Opener](https://amo.moio-studio.com/)** | Chrome MV3 extension that opens upcoming Google Calendar video meetings locally | `In Development` |
+| **[Note Booster](https://web.note-booster.app/)** | Analytics dashboard and Chrome extension for note creators | `Live` |
 
 ## Tech Stack
 
-`TypeScript` · `React` · `Astro` · `Cloudflare Workers` · `Hono` · `Chrome Extensions (MV3)` · `Edge AI` · `Hugo`
+`TypeScript` · `React` · `Astro` · `Cloudflare Workers` · `Hono` · `Chrome Extensions (MV3)` · `Swift / macOS` · `ESP32-C6 / BLE` · `Edge AI`
 
-## Notes & Contact
+## Links & Contact
 
-- **Studio Hub & Legal**: [moio-studio.com](https://moio-studio.com/)
-- **Personal Blog**: [tnihei.com](https://tnihei.com/)
-- **Articles (Zenn)**: [zenn.dev/2timesbottle](https://zenn.dev/2timesbottle)
+- **Website**: [moio-studio.com](https://moio-studio.com/) ([EN](https://moio-studio.com/en/) · [About](https://moio-studio.com/en/about/))
 - **X**: [@moio_studio](https://x.com/moio_studio)
 - **General Inquiries**: [contact@moio-studio.com](mailto:contact@moio-studio.com)
 - **Support & Legal**: [support@moio-studio.com](mailto:support@moio-studio.com)
